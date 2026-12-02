@@ -1,0 +1,37 @@
+/* Right-hand "On this page" (components/Toc.tsx). Loaded after globals.css, so it overrides it. */
+
+.toc { flex: 0 1 230px; padding: 36px 20px 36px 12px; font-size: 13px; }
+.toc-inner { position: sticky; top: 90px; }
+
+.toc-title {
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 12px; padding-left: 2px;
+  font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--text-primary); opacity: .75;
+}
+.toc-title svg { flex: none; color: var(--primary); opacity: 1; }
+
+/* Same rail as the sidebar; the section being read is marked on it. */
+.toc-list { display: flex; flex-direction: column; gap: 2px; border-left: 1px solid var(--bg-border); padding-left: 0; }
+.toc-list a {
+  position: relative; display: block;
+  padding: 5px 10px 5px 14px; border-radius: 0 6px 6px 0;
+  color: var(--text-secondary); line-height: 1.45;
+  transition: color .15s ease, background-color .15s ease;
+}
+.toc-list a:hover { color: var(--text-primary); background: var(--bg-card); }
+.toc-list a::before {
+  content: ""; position: absolute; left: -2px; top: 6px; bottom: 6px;
+  width: 3px; border-radius: 3px; background: var(--primary);
+  transform: scaleY(0); transition: transform .2s ease;
+}
+.toc-list a[aria-current="location"] { color: var(--primary); font-weight: 600; }
+.toc-list a[aria-current="location"]::before { transform: scaleY(1); }
+
+/* Khmer: no capitals or letter-spacing, taller lines for stacked glyphs. */
+:root[data-lang="km"] .toc-title { font-size: 12.5px; letter-spacing: 0; text-transform: none; font-weight: 600; }
+:root[data-lang="km"] .toc-list a { font-size: 13.5px; line-height: 1.7; }
+
+@media (prefers-reduced-motion: reduce) {
+  .toc-list a, .toc-list a::before { transition: none; }
+}

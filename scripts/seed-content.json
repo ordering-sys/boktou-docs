@@ -1,0 +1,858 @@
+{
+  "nav": [
+    {
+      "group": {
+        "en": "Getting started",
+        "km": "ចាប់ផ្តើម"
+      },
+      "slugs": [
+        "introduction",
+        "feature-guide",
+        "signing-in"
+      ]
+    },
+    {
+      "group": {
+        "en": "Daily operations",
+        "km": "ប្រតិបត្តិការប្រចាំថ្ងៃ"
+      },
+      "slugs": [
+        "managing-orders",
+        "payments",
+        "tables-queue"
+      ]
+    },
+    {
+      "group": {
+        "en": "Menu",
+        "km": "ម៉ឺនុយ"
+      },
+      "slugs": [
+        "menu-items",
+        "prices-options",
+        "availability"
+      ]
+    },
+    {
+      "group": {
+        "en": "Owner only",
+        "km": "សម្រាប់ម្ចាស់ហាង"
+      },
+      "ownerOnly": true,
+      "slugs": [
+        "sales-reports",
+        "staff-accounts",
+        "store-settings"
+      ]
+    }
+  ],
+  "permissions": [
+    {
+      "feature": {
+        "en": "Take & complete orders",
+        "km": "ទទួល និងបញ្ចប់ការកុម្ម៉ង់"
+      },
+      "cashier": "yes"
+    },
+    {
+      "feature": {
+        "en": "Cancel / refund orders",
+        "km": "បោះបង់ / សងប្រាក់ការកុម្ម៉ង់"
+      },
+      "cashier": "approval"
+    },
+    {
+      "feature": {
+        "en": "Mark items sold out",
+        "km": "កំណត់មុខម្ហូបថាអស់"
+      },
+      "cashier": "yes"
+    },
+    {
+      "feature": {
+        "en": "Edit menu & prices",
+        "km": "កែម៉ឺនុយ និងតម្លៃ"
+      },
+      "cashier": "no"
+    },
+    {
+      "feature": {
+        "en": "View sales reports",
+        "km": "មើលរបាយការណ៍លក់"
+      },
+      "cashier": "no"
+    },
+    {
+      "feature": {
+        "en": "Manage staff accounts",
+        "km": "គ្រប់គ្រងគណនីបុគ្គលិក"
+      },
+      "cashier": "no"
+    }
+  ],
+  "docs": [
+    {
+      "slug": "introduction",
+      "title": {
+        "en": "Introduction",
+        "km": "សេចក្តីផ្តើម"
+      },
+      "description": {
+        "en": "What the admin dashboard is for and who can use this guide.",
+        "km": "ផ្ទាំងគ្រប់គ្រងប្រើសម្រាប់អ្វី និងអ្នកណាអាចប្រើមគ្គុទ្ទេសក៍នេះ។"
+      },
+      "sections": [
+        {
+          "id": "about",
+          "title": {
+            "en": "About this guide",
+            "km": "អំពីមគ្គុទ្ទេសក៍នេះ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "This guide explains how to run BokTou from the admin dashboard. It is written for Owner and Cashier accounts only.",
+                "km": "មគ្គុទ្ទេសក៍នេះពន្យល់ពីរបៀបដំណើរការ BokTou ពីផ្ទាំងគ្រប់គ្រង។ វាសរសេរសម្រាប់តែគណនីម្ចាស់ហាង និងអ្នកគិតលុយប៉ុណ្ណោះ។"
+              }
+            },
+            {
+              "type": "note",
+              "text": {
+                "en": "Some pages are marked Owner only. Cashiers do not see them in the menu.",
+                "km": "ទំព័រខ្លះមានសញ្ញា «សម្រាប់ម្ចាស់ហាង»។ អ្នកគិតលុយមិនឃើញទំព័រទាំងនោះក្នុងម៉ឺនុយទេ។"
+              }
+            }
+          ]
+        },
+        {
+          "id": "where-to-start",
+          "title": {
+            "en": "Where to start",
+            "km": "ចាប់ផ្តើមពីណា"
+          },
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": {
+                    "en": "Feature guide",
+                    "km": "មគ្គុទ្ទេសក៍មុខងារ"
+                  },
+                  "body": {
+                    "en": "A tour of every part of the dashboard.",
+                    "km": "ណែនាំគ្រប់ផ្នែកនៃផ្ទាំងគ្រប់គ្រង។"
+                  },
+                  "slug": "feature-guide"
+                },
+                {
+                  "title": {
+                    "en": "Signing in",
+                    "km": "ការចូលគណនី"
+                  },
+                  "body": {
+                    "en": "Get into your account and stay secure.",
+                    "km": "ចូលគណនីរបស់អ្នក និងរក្សាសុវត្ថិភាព។"
+                  },
+                  "slug": "signing-in"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "feature-guide",
+      "title": {
+        "en": "BokTou Feature Guide",
+        "km": "មគ្គុទ្ទេសក៍មុខងារ BokTou"
+      },
+      "navTitle": {
+        "en": "Feature Guide",
+        "km": "មគ្គុទ្ទេសក៍មុខងារ"
+      },
+      "description": {
+        "en": "Everything you need to run the ordering system day to day.",
+        "km": "អ្វីៗទាំងអស់ដែលអ្នកត្រូវការដើម្បីដំណើរការប្រព័ន្ធកុម្ម៉ង់ប្រចាំថ្ងៃ។"
+      },
+      "sections": [
+        {
+          "id": "quick-start",
+          "title": {
+            "en": "Quick start",
+            "km": "ចាប់ផ្តើមរហ័ស"
+          },
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": {
+                    "en": "Managing orders",
+                    "km": "គ្រប់គ្រងការកុម្ម៉ង់"
+                  },
+                  "body": {
+                    "en": "Create, edit, and complete customer orders.",
+                    "km": "បង្កើត កែ និងបញ្ចប់ការកុម្ម៉ង់របស់អតិថិជន។"
+                  },
+                  "slug": "managing-orders"
+                },
+                {
+                  "title": {
+                    "en": "Payments",
+                    "km": "ការទូទាត់"
+                  },
+                  "body": {
+                    "en": "Take payment and print or resend receipts.",
+                    "km": "ទទួលការទូទាត់ និងបោះពុម្ព ឬផ្ញើវិក្កយបត្រម្តងទៀត។"
+                  },
+                  "slug": "payments"
+                },
+                {
+                  "title": {
+                    "en": "Sales reports",
+                    "km": "របាយការណ៍លក់"
+                  },
+                  "body": {
+                    "en": "Daily and monthly revenue at a glance.",
+                    "km": "ចំណូលប្រចាំថ្ងៃ និងប្រចាំខែ មើលបានភ្លាមៗ។"
+                  },
+                  "slug": "sales-reports",
+                  "ownerOnly": true
+                },
+                {
+                  "title": {
+                    "en": "Staff accounts",
+                    "km": "គណនីបុគ្គលិក"
+                  },
+                  "body": {
+                    "en": "Add cashiers and reset their access.",
+                    "km": "បន្ថែមអ្នកគិតលុយ និងកំណត់ការចូលប្រើឡើងវិញ។"
+                  },
+                  "slug": "staff-accounts",
+                  "ownerOnly": true
+                },
+                {
+                  "title": {
+                    "en": "Menu availability",
+                    "km": "មុខម្ហូបដែលមាន"
+                  },
+                  "body": {
+                    "en": "Mark items sold out for today.",
+                    "km": "កំណត់មុខម្ហូបថាអស់សម្រាប់ថ្ងៃនេះ។"
+                  },
+                  "slug": "availability"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roles",
+          "title": {
+            "en": "Who can do what",
+            "km": "អ្នកណាអាចធ្វើអ្វីបាន"
+          },
+          "blocks": [
+            {
+              "type": "perms"
+            }
+          ]
+        },
+        {
+          "id": "take-an-order",
+          "title": {
+            "en": "Take an order",
+            "km": "ទទួលការកុម្ម៉ង់"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open Orders → New order.",
+                  "km": "បើក ការកុម្ម៉ង់ → ការកុម្ម៉ង់ថ្មី។"
+                },
+                {
+                  "en": "Pick items from the menu and set quantity and options.",
+                  "km": "ជ្រើសមុខម្ហូបពីម៉ឺនុយ ហើយកំណត់ចំនួន និងជម្រើស។"
+                },
+                {
+                  "en": "Confirm the payment method, then press Complete.",
+                  "km": "បញ្ជាក់វិធីទូទាត់ រួចចុច បញ្ចប់។"
+                }
+              ]
+            },
+            {
+              "type": "code",
+              "title": {
+                "en": "Keyboard shortcuts",
+                "km": "ផ្លូវកាត់ក្តារចុច"
+              },
+              "text": {
+                "en": "N        New order\n/        Search menu\nEnter    Complete order\nEsc      Cancel",
+                "km": "N        ការកុម្ម៉ង់ថ្មី\n/        ស្វែងរកម៉ឺនុយ\nEnter    បញ្ចប់ការកុម្ម៉ង់\nEsc      បោះបង់"
+              }
+            }
+          ]
+        },
+        {
+          "id": "owner-tools",
+          "title": {
+            "en": "Owner tools",
+            "km": "ឧបករណ៍ម្ចាស់ហាង"
+          },
+          "ownerOnly": true,
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Owners also manage the menu, prices, staff accounts, store settings and sales reports. See the Owner only section in the menu.",
+                "km": "ម្ចាស់ហាងក៏គ្រប់គ្រងម៉ឺនុយ តម្លៃ គណនីបុគ្គលិក ការកំណត់ហាង និងរបាយការណ៍លក់ផងដែរ។ សូមមើលផ្នែក «សម្រាប់ម្ចាស់ហាង» ក្នុងម៉ឺនុយ។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "signing-in",
+      "title": {
+        "en": "Signing in",
+        "km": "ការចូលគណនី"
+      },
+      "description": {
+        "en": "How to sign in to the admin dashboard and keep your account safe.",
+        "km": "របៀបចូលផ្ទាំងគ្រប់គ្រង និងរក្សាគណនីរបស់អ្នកឱ្យមានសុវត្ថិភាព។"
+      },
+      "sections": [
+        {
+          "id": "sign-in",
+          "title": {
+            "en": "Sign in",
+            "km": "ចូលគណនី"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open the admin dashboard address in your browser.",
+                  "km": "បើកអាសយដ្ឋានផ្ទាំងគ្រប់គ្រងក្នុងកម្មវិធីរុករករបស់អ្នក។"
+                },
+                {
+                  "en": "Enter the email and password for your account.",
+                  "km": "បញ្ចូលអ៊ីមែល និងពាក្យសម្ងាត់នៃគណនីរបស់អ្នក។"
+                },
+                {
+                  "en": "You land on the dashboard home for your role.",
+                  "km": "អ្នកនឹងទៅដល់ទំព័រដើមសម្រាប់តួនាទីរបស់អ្នក។"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "forgot-password",
+          "title": {
+            "en": "Forgot password",
+            "km": "ភ្លេចពាក្យសម្ងាត់"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Cashiers ask the owner to reset their password from Staff accounts. Owners use “Forgot password” on the sign-in screen.",
+                "km": "អ្នកគិតលុយសុំឱ្យម្ចាស់ហាងកំណត់ពាក្យសម្ងាត់ឡើងវិញពី គណនីបុគ្គលិក។ ម្ចាស់ហាងប្រើ «ភ្លេចពាក្យសម្ងាត់» នៅលើអេក្រង់ចូល។"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shared-devices",
+          "title": {
+            "en": "Shared devices",
+            "km": "ឧបករណ៍ប្រើរួមគ្នា"
+          },
+          "blocks": [
+            {
+              "type": "note",
+              "text": {
+                "en": "Always sign out at the end of your shift on a shared till or tablet.",
+                "km": "ត្រូវចាកចេញពីគណនីជានិច្ចនៅចុងវេនការងារ លើម៉ាស៊ីនគិតលុយ ឬថេប្លេតដែលប្រើរួមគ្នា។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "managing-orders",
+      "title": {
+        "en": "Managing orders",
+        "km": "គ្រប់គ្រងការកុម្ម៉ង់"
+      },
+      "description": {
+        "en": "Create, edit, track and complete customer orders.",
+        "km": "បង្កើត កែ តាមដាន និងបញ្ចប់ការកុម្ម៉ង់របស់អតិថិជន។"
+      },
+      "sections": [
+        {
+          "id": "new-order",
+          "title": {
+            "en": "Create an order",
+            "km": "បង្កើតការកុម្ម៉ង់"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open Orders → New order.",
+                  "km": "បើក ការកុម្ម៉ង់ → ការកុម្ម៉ង់ថ្មី។"
+                },
+                {
+                  "en": "Add items and choose options.",
+                  "km": "បន្ថែមមុខម្ហូប និងជ្រើសជម្រើស។"
+                },
+                {
+                  "en": "Add a note for the kitchen if needed.",
+                  "km": "បន្ថែមកំណត់ចំណាំសម្រាប់ផ្ទះបាយ បើចាំបាច់។"
+                },
+                {
+                  "en": "Press Complete to send it.",
+                  "km": "ចុច បញ្ចប់ ដើម្បីផ្ញើ។"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edit-order",
+          "title": {
+            "en": "Edit an open order",
+            "km": "កែការកុម្ម៉ង់ដែលកំពុងបើក"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Open the order from the Orders list, change items or quantities, then save. Completed orders can only be refunded, not edited.",
+                "km": "បើកការកុម្ម៉ង់ពីបញ្ជីការកុម្ម៉ង់ ប្តូរមុខម្ហូប ឬចំនួន រួចរក្សាទុក។ ការកុម្ម៉ង់ដែលបានបញ្ចប់អាចតែសងប្រាក់វិញ មិនអាចកែបានទេ។"
+              }
+            }
+          ]
+        },
+        {
+          "id": "statuses",
+          "title": {
+            "en": "Order statuses",
+            "km": "ស្ថានភាពការកុម្ម៉ង់"
+          },
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "en": "Pending — received, not started.",
+                  "km": "កំពុងរង់ចាំ — បានទទួល មិនទាន់ចាប់ផ្តើម។"
+                },
+                {
+                  "en": "Preparing — the kitchen is working on it.",
+                  "km": "កំពុងរៀបចំ — ផ្ទះបាយកំពុងធ្វើ។"
+                },
+                {
+                  "en": "Ready — waiting for pickup or serving.",
+                  "km": "រួចរាល់ — រង់ចាំយក ឬបម្រើ។"
+                },
+                {
+                  "en": "Completed — paid and closed.",
+                  "km": "បានបញ្ចប់ — បានទូទាត់ និងបិទ។"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "refunds",
+          "title": {
+            "en": "Cancel or refund",
+            "km": "បោះបង់ ឬសងប្រាក់វិញ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Open the order and choose Refund. A cashier refund needs owner approval.",
+                "km": "បើកការកុម្ម៉ង់ ហើយជ្រើស សងប្រាក់វិញ។ ការសងប្រាក់ដោយអ្នកគិតលុយត្រូវការការអនុម័តពីម្ចាស់ហាង។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "payments",
+      "title": {
+        "en": "Payments & receipts",
+        "km": "ការទូទាត់ និងវិក្កយបត្រ"
+      },
+      "description": {
+        "en": "Take payment and print or resend receipts.",
+        "km": "ទទួលការទូទាត់ និងបោះពុម្ព ឬផ្ញើវិក្កយបត្រម្តងទៀត។"
+      },
+      "sections": [
+        {
+          "id": "take-payment",
+          "title": {
+            "en": "Take payment",
+            "km": "ទទួលការទូទាត់"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open the order and press Pay.",
+                  "km": "បើកការកុម្ម៉ង់ ហើយចុច ទូទាត់។"
+                },
+                {
+                  "en": "Choose the payment method.",
+                  "km": "ជ្រើសវិធីទូទាត់។"
+                },
+                {
+                  "en": "Confirm the amount received.",
+                  "km": "បញ្ជាក់ចំនួនទឹកប្រាក់ដែលបានទទួល។"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "receipts",
+          "title": {
+            "en": "Receipts",
+            "km": "វិក្កយបត្រ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "After payment you can print the receipt or reopen it later from the order.",
+                "km": "ក្រោយទូទាត់ អ្នកអាចបោះពុម្ពវិក្កយបត្រ ឬបើកវាម្តងទៀតនៅពេលក្រោយពីការកុម្ម៉ង់។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tables-queue",
+      "title": {
+        "en": "Tables & queue",
+        "km": "តុ និងជួររង់ចាំ"
+      },
+      "description": {
+        "en": "Follow which orders belong to which table and what is next.",
+        "km": "តាមដានថាការកុម្ម៉ង់ណាជារបស់តុណា និងអ្វីត្រូវធ្វើបន្ទាប់។"
+      },
+      "sections": [
+        {
+          "id": "queue",
+          "title": {
+            "en": "Order queue",
+            "km": "ជួរការកុម្ម៉ង់"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "The queue shows open orders oldest first so nothing is forgotten.",
+                "km": "ជួរបង្ហាញការកុម្ម៉ង់ដែលកំពុងបើក ចាស់ជាងគេមុន ដើម្បីកុំឱ្យភ្លេចអ្វីមួយ។"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tables",
+          "title": {
+            "en": "Tables",
+            "km": "តុ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Pick a table to see its open orders and mark it free after the guests leave.",
+                "km": "ជ្រើសតុមួយដើម្បីមើលការកុម្ម៉ង់របស់វា ហើយកំណត់ថាទំនេរ បន្ទាប់ពីភ្ញៀវចាកចេញ។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "menu-items",
+      "title": {
+        "en": "Items & categories",
+        "km": "មុខម្ហូប និងប្រភេទ"
+      },
+      "description": {
+        "en": "Add, edit and organise menu items.",
+        "km": "បន្ថែម កែ និងរៀបចំមុខម្ហូប។"
+      },
+      "ownerOnly": true,
+      "sections": [
+        {
+          "id": "add-item",
+          "title": {
+            "en": "Add an item",
+            "km": "បន្ថែមមុខម្ហូប"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open Menu → Items.",
+                  "km": "បើក ម៉ឺនុយ → មុខម្ហូប។"
+                },
+                {
+                  "en": "Press Add item.",
+                  "km": "ចុច បន្ថែមមុខម្ហូប។"
+                },
+                {
+                  "en": "Enter the name, category, price and photo.",
+                  "km": "បញ្ចូលឈ្មោះ ប្រភេទ តម្លៃ និងរូបភាព។"
+                },
+                {
+                  "en": "Save.",
+                  "km": "រក្សាទុក។"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "categories",
+          "title": {
+            "en": "Categories",
+            "km": "ប្រភេទ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Group items into categories so customers and cashiers find them quickly.",
+                "km": "ដាក់មុខម្ហូបជាប្រភេទ ដើម្បីឱ្យអតិថិជន និងអ្នកគិតលុយរកឃើញបានលឿន។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "prices-options",
+      "title": {
+        "en": "Prices & options",
+        "km": "តម្លៃ និងជម្រើស"
+      },
+      "description": {
+        "en": "Set prices, sizes and add-ons.",
+        "km": "កំណត់តម្លៃ ទំហំ និងគ្រឿងបន្ថែម។"
+      },
+      "ownerOnly": true,
+      "sections": [
+        {
+          "id": "prices",
+          "title": {
+            "en": "Change a price",
+            "km": "ប្តូរតម្លៃ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Open the item, change its price and save. New orders use the new price right away.",
+                "km": "បើកមុខម្ហូប ប្តូរតម្លៃ រួចរក្សាទុក។ ការកុម្ម៉ង់ថ្មីប្រើតម្លៃថ្មីភ្លាមៗ។"
+              }
+            }
+          ]
+        },
+        {
+          "id": "options",
+          "title": {
+            "en": "Options and add-ons",
+            "km": "ជម្រើស និងគ្រឿងបន្ថែម"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Add option groups such as size or sugar level, each with its own extra price.",
+                "km": "បន្ថែមក្រុមជម្រើស ដូចជាទំហំ ឬកម្រិតស្ករ ដែលនីមួយៗមានតម្លៃបន្ថែមរៀងៗខ្លួន។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "availability",
+      "title": {
+        "en": "Availability",
+        "km": "មុខម្ហូបដែលមាន"
+      },
+      "description": {
+        "en": "Mark items sold out for today.",
+        "km": "កំណត់មុខម្ហូបថាអស់សម្រាប់ថ្ងៃនេះ។"
+      },
+      "sections": [
+        {
+          "id": "sold-out",
+          "title": {
+            "en": "Mark an item sold out",
+            "km": "កំណត់មុខម្ហូបថាអស់"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open Menu → Availability.",
+                  "km": "បើក ម៉ឺនុយ → មុខម្ហូបដែលមាន។"
+                },
+                {
+                  "en": "Switch the item off.",
+                  "km": "បិទមុខម្ហូបនោះ។"
+                },
+                {
+                  "en": "Switch it back on when it is available again.",
+                  "km": "បើកវាវិញនៅពេលមានម្តងទៀត។"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sales-reports",
+      "title": {
+        "en": "Sales reports",
+        "km": "របាយការណ៍លក់"
+      },
+      "description": {
+        "en": "Revenue and best sellers by day and month.",
+        "km": "ចំណូល និងមុខម្ហូបលក់ដាច់បំផុត តាមថ្ងៃ និងខែ។"
+      },
+      "ownerOnly": true,
+      "sections": [
+        {
+          "id": "reports",
+          "title": {
+            "en": "Read the reports",
+            "km": "អានរបាយការណ៍"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Open Reports to see revenue, number of orders and best-selling items for the period you choose.",
+                "km": "បើក របាយការណ៍ ដើម្បីមើលចំណូល ចំនួនការកុម្ម៉ង់ និងមុខម្ហូបលក់ដាច់បំផុត សម្រាប់រយៈពេលដែលអ្នកជ្រើស។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "staff-accounts",
+      "title": {
+        "en": "Staff accounts",
+        "km": "គណនីបុគ្គលិក"
+      },
+      "description": {
+        "en": "Add cashiers and manage their access.",
+        "km": "បន្ថែមអ្នកគិតលុយ និងគ្រប់គ្រងការចូលប្រើរបស់ពួកគេ។"
+      },
+      "ownerOnly": true,
+      "sections": [
+        {
+          "id": "add-cashier",
+          "title": {
+            "en": "Add a cashier",
+            "km": "បន្ថែមអ្នកគិតលុយ"
+          },
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                {
+                  "en": "Open Staff.",
+                  "km": "បើក បុគ្គលិក។"
+                },
+                {
+                  "en": "Press Add staff and enter their details.",
+                  "km": "ចុច បន្ថែមបុគ្គលិក ហើយបញ្ចូលព័ត៌មានរបស់ពួកគេ។"
+                },
+                {
+                  "en": "Choose the Cashier role and save.",
+                  "km": "ជ្រើសតួនាទី អ្នកគិតលុយ រួចរក្សាទុក។"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "title": {
+            "en": "Reset a password",
+            "km": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Open the staff member and choose Reset password.",
+                "km": "បើកបុគ្គលិកនោះ ហើយជ្រើស កំណត់ពាក្យសម្ងាត់ឡើងវិញ។"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "store-settings",
+      "title": {
+        "en": "Store settings",
+        "km": "ការកំណត់ហាង"
+      },
+      "description": {
+        "en": "Shop name, opening hours and other settings.",
+        "km": "ឈ្មោះហាង ម៉ោងបើក និងការកំណត់ផ្សេងៗ។"
+      },
+      "ownerOnly": true,
+      "sections": [
+        {
+          "id": "general",
+          "title": {
+            "en": "General",
+            "km": "ទូទៅ"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Set your shop name, logo, address and opening hours.",
+                "km": "កំណត់ឈ្មោះហាង ឡូហ្គោ អាសយដ្ឋាន និងម៉ោងបើក។"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

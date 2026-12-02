@@ -1,0 +1,6 @@
+/* Language: every string is rendered in both; show the one in <html data-lang>. */
+:root:not([data-lang="km"]) .i18n-km, :root[data-lang="km"] .i18n-en { display: none; }
+/* Khmer glyphs are taller and have no capitals or letter-spacing. */
+:root[data-lang="km"] body { line-height: 1.85; }
+:root[data-lang="km"] .nav-label { text-transform: none; letter-spacing: 0; font-size: 12px; }
+:root[data-lang="km"] .title { line-height: 1.35; letter-spacing: 0; }

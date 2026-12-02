@@ -1,0 +1,48 @@
+/* Header language switch (components/Header.tsx). Own file so dev reloads always pick it up. */
+
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; flex: none;
+  height: 40px; padding: 3px;
+  border: 1px solid var(--bg-border); border-radius: 999px;
+  background: var(--bg-surface);
+}
+.lang-switch button {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 100%; padding: 0 12px 0 8px;
+  border: 1px solid transparent; border-radius: 999px;
+  background: transparent; color: var(--text-secondary);
+  font: inherit; font-size: 13px; font-weight: 500; line-height: 1;
+  cursor: pointer; white-space: nowrap;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+/* Flags: rounded, with a hairline so the white in both flags doesn't melt into the background. */
+.lang-switch .flag {
+  width: 22px; height: 15px; flex: none; border-radius: 3px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--text-primary) 18%, transparent);
+  opacity: .65; filter: saturate(.7);
+  transition: opacity .15s ease, filter .15s ease;
+}
+.lang-switch button:hover { color: var(--text-primary); }
+.lang-switch button:hover .flag { opacity: .9; filter: none; }
+
+/* Selected: a raised chip with an amber ring; the flag stays in full colour. */
+.lang-switch button[aria-pressed="true"] {
+  background: var(--bg-card); color: var(--text-primary); font-weight: 600;
+  border-color: var(--primary);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 12%), 0 0 0 2px color-mix(in srgb, var(--primary) 18%, transparent);
+}
+.lang-switch button[aria-pressed="true"] .flag { opacity: 1; filter: none; }
+.lang-switch button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 35%, transparent);
+}
+/* Khmer script is taller; keep it optically the same size as "EN". */
+.lang-switch-label:lang(km) { font-size: 12px; }
+
+@media (max-width: 480px) {
+  .lang-switch-label { display: none; }
+  .lang-switch button { padding: 0 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-switch button, .lang-switch .flag { transition: none; }
+}
